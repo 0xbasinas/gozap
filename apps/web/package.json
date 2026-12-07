@@ -12,15 +12,15 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@better-auth/api-key": "1.7.26",
-    "@better-auth/electron": "^1.7.26",
-    "@better-auth/passkey": "^1.7.26",
-    "@better-auth/sso": "1.7.26",
+    "@better-auth/api-key": "1.7.29",
+    "@better-auth/electron": "^1.7.29",
+    "@better-auth/passkey": "^1.7.29",
+    "@better-auth/sso": "1.7.29",
     "@repo/shared": "workspace:*",
-    "better-auth": "^1.7.26",
+    "better-auth": "^1.7.29",
     "react": "catalog:",
     "react-dom": "catalog:",
-    "react-router": "^8.5.2"
+    "react-router": "^8.5.3"
   },
   "devDependencies": {
     "@repo/ui": "workspace:*",

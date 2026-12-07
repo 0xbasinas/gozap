@@ -14,11 +14,11 @@
     "version:create": "node scripts/version-create.mjs"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.1",
+    "@astrojs/starlight": "^0.43.2",
     "@astrojs/starlight-tailwind": "^5.0.0",
     "@tailwindcss/vite": "catalog:",
-    "astro": "^7.4.13",
-    "mermaid": "^12.3.0",
+    "astro": "^7.4.14",
+    "mermaid": "^12.4.1",
     "tailwindcss": "catalog:"
   },
   "devDependencies": {
